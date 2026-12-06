@@ -5,7 +5,7 @@
 {
   "firstName": "Abdellah",
   "lastName": "DAKIR ALLAH",
-  "nickname": "black-purple-jr",
+  "nickname": "The Founding Scout",
   "location": "Morocco",
   "fields": [
       "Full-stack web development",
