@@ -45,6 +45,7 @@
 ![Static Badge](https://img.shields.io/badge/Git-orange?logo=git&logoColor=%23F05032&labelColor=%231F1F1F&color=%23F05032)
 ![Static Badge](https://img.shields.io/badge/Github-black?logo=github&logoColor=%23ffffff&labelColor=%231F1F1F&color=%23181717)
 ![github pages](https://img.shields.io/static/v1?label=%20&message=Github%20Pages&color=%23222222&labelColor=%23ff000000&logo=githubpages&logoColor=%23fafafa)
+![Static Badge](https://img.shields.io/badge/Github%20Actions-blue?logo=githubactions&logoColor=%232088FF&labelColor=%231f1f1f&color=%232088FF)
 ![Static Badge](https://img.shields.io/badge/Docker-blue?logo=docker&logoColor=%232496ED&labelColor=%231f1f1f&color=%232496ED)
 ![Static Badge](https://img.shields.io/badge/PyPI-blue?logo=pypi&logoColor=%233775A9&labelColor=%231F1F1F&color=%233775A9)
 ![Static Badge](https://img.shields.io/badge/Composer-brown?logo=composer&logoColor=%23885630&labelColor=%231F1F1F&color=%23885630)
@@ -58,5 +59,4 @@
 ![Static Badge](https://img.shields.io/badge/Android%20Studio-green?logo=androidstudio&logoColor=%233DDC84&labelColor=%231F1F1F&color=%233DDC84)
 ![Static Badge](https://img.shields.io/badge/IntelliJ%20Idea-Orange?logo=intellijidea&logoColor=%23B1428A&labelColor=%231f1f1f&color=%23B1428A)
 ![Static Badge](https://img.shields.io/badge/PyCharm-yellow?logo=pycharm&logoColor=%23F7DF1E&labelColor=%231F1F1F&color=%23F7DF1E)
-![Static Badge](https://img.shields.io/badge/Neovim-orange?logo=neovim&logoColor=%2357A143&labelColor=%231F1F1F&color=%2357A143)
 
