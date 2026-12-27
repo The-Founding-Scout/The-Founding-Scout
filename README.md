@@ -1,4 +1,4 @@
-# Hi, I'm Abdellah 👋
+a# Hi, I'm Abdellah 👋
 
 ```json
 
@@ -10,7 +10,7 @@
   "fields": [
       "Full-stack web development",
       "Mobile apps development",
-      "Desktop GUIs"
+      "Desktop apps"
   ]
 }
 
